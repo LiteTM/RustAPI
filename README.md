@@ -1,9 +1,7 @@
 <div align="center">
 
-# - RustAPI for RustCL -
+# RustAPI for RustCL 
 
-[![PHP](https://img.shields.io/badge/PHP-8.2+-ff8700?logo=php&logoColor=white)](https://www.php.net/)
-[![PocketMine-MP](https://img.shields.io/badge/PocketMine--MP-5-ff8700)](https://github.com/pmmp/PocketMine-MP)
 [![Type](https://img.shields.io/badge/type-virion-ff8700)](virion.yml)
 [![RustCL](https://img.shields.io/badge/RustCL-1.0.5-3fb950)](https://github.com/LiteTM/RustCL)
 [![Version](https://img.shields.io/badge/version-1.0.0-555)](virion.yml)
